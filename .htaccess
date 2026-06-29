@@ -1,0 +1,13 @@
+# Proteksi folder config dari akses langsung
+<FilesMatch "\.php$">
+    # Allow PHP execution
+</FilesMatch>
+
+# Deny access to sensitive files
+<FilesMatch "\.(sql|md|txt|log)$">
+    Require all denied
+</FilesMatch>
+
+# Custom error pages (optional)
+ErrorDocument 404 /bila%20cantik/pages/login.php
+ErrorDocument 403 /bila%20cantik/pages/login.php
